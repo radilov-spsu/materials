@@ -134,6 +134,10 @@ nav:
           - "Лабораторная 4 · Одиночка": OOP/labs/04-odinochka-i-ukhod-ot-nego.md
           - "Лабораторная 5 · Адаптер": OOP/labs/05-adapter-podruzhit-nesovmestimoe.md
           - "Лабораторная 6 · Мост": OOP/labs/06-most-dve-ierarkhii-vmesto-odnoy.md
+          - "Лабораторная 7 · Компоновщик": OOP/labs/07-komponovshchik-derevo-i-list.md
+          - "Лабораторная 8 · Декоратор": OOP/labs/08-dekorator-obyazannosti-sloyami.md
+          - "Лабораторная 9 · Фасад": OOP/labs/09-fasad-prostaya-dver-v-podsistemu.md
+          - "Лабораторная 10 · Заместитель": OOP/labs/10-zamestitel-vse-chetyre-vida.md
   - Технология программирования:
       - О курсе: TechProg/index.md
       - "Проект курса":
