@@ -1,0 +1,32 @@
+# Условия квестов так, как их хотел бы писать дизайнер.
+# Формат: <идентификатор квеста> = <условие>
+# Этапы 1-2: научите игру читать этот файл.
+# Этап 2: все эти строки обязаны разбираться без ошибок, а строки
+#         из плохо-примеров ниже — падать с внятным сообщением и позицией.
+
+CryptKey            = level >= 5 and has("ключ от склепа") and not visited("крипта")
+ThiefsDeal          = (reputation("воры") > 30 or has("отмычка")) and time == "ночь"
+DrownedChapel       = level >= 8 and visited("затопленный берег") and not has("печать воды")
+WolfPack            = level >= 3 and time != "день" and reputation("охотники") >= 10
+SaltRoad            = has("соляная грамота") and reputation("купцы") > 0
+BrokenSeal          = level >= 12 and has("печать воды") and has("печать огня") and not visited("нижний чертог")
+MidnightMarket      = time == "ночь" and (reputation("воры") > 50 or reputation("купцы") > 50)
+OldDebt             = reputation("купцы") < 0 and level >= 4
+GravediggersFavour  = visited("крипта") and has("лопата") and time != "утро"
+LostCaravan         = level >= 6 and visited("соляная дорога") and not has("карта каравана")
+BurningField        = has("печать огня") and reputation("охотники") >= 20 and level >= 9
+SilentBell          = visited("затопленный берег") and visited("крипта") and time == "вечер"
+HollowTree          = level >= 2 and not visited("дуплистое дерево")
+LastRites           = level >= 15 and has("печать воды") and has("печать огня") and visited("нижний чертог") and reputation("жрецы") > 40
+
+# --- Проверка приоритетов. Разберите и сравните ФОРМУ дерева, а не только результат.
+# level >= 1 or level >= 99 and level >= 100      должно быть: a or (b and c)
+# not has("нож") and level >= 2                   должно быть: (not a) and b
+# not (has("нож") and level >= 2)                 скобки меняют смысл
+
+# --- Плохие строки: каждая обязана дать сообщение с позицией.
+# level >= 5 and has("ключ"                       незакрытая скобка
+# knows("тайна")                                  неизвестная функция
+# has()                                           пропущенный аргумент
+# level >= 5 лишний мусор                         мусор в конце
+#                                                 пустая строка

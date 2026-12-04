@@ -1,5 +1,5 @@
 using GameProxies.Assets;
-using GameProxies.Console;
+using GameProxies.DevConsole;
 using GameProxies.Services;
 using Xunit;
 

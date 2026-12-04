@@ -1,4 +1,4 @@
-namespace GameProxies.Console;
+namespace GameProxies.DevConsole;
 
 /// <summary>Роли для защищающего заместителя (этап 2).</summary>
 public enum Role

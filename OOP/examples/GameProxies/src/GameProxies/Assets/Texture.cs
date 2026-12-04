@@ -28,5 +28,5 @@ public sealed class Texture : ITexture
 
     public Size GetSize() => Size;
 
-    public void Draw(int x, int y) => System.Console.WriteLine($"  рисую «{Name}» в ({x},{y})");
+    public void Draw(int x, int y) => Console.WriteLine($"  рисую «{Name}» в ({x},{y})");
 }

@@ -1,4 +1,4 @@
-namespace GameProxies.Console;
+namespace GameProxies.DevConsole;
 
 /// <summary>
 /// ЭТАП 0. Консоль разработчика без единой проверки прав:

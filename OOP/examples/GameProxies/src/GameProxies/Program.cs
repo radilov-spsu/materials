@@ -1,6 +1,6 @@
 using System.Diagnostics;
 using GameProxies.Assets;
-using GameProxies.Console;
+using GameProxies.DevConsole;
 using GameProxies.Services;
 
 System.Console.OutputEncoding = System.Text.Encoding.UTF8;

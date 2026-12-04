@@ -40,9 +40,9 @@ src/GameProxies/
     Services/IScoreService.cs       интерфейс сервиса рекордов
     Services/ScoreServer.cs         «серверная» реализация
     Services/Channel.cs             канал связи: задержка, сбои, потери
-    Console/ICheatCommands.cs       интерфейс консоли разработчика
-    Console/CheatCommands.cs        ← этап 0: без единой проверки прав
-    Console/Role.cs                 роли для этапа 2
+    DevConsole/ICheatCommands.cs       интерфейс консоли разработчика
+    DevConsole/CheatCommands.cs        ← этап 0: без единой проверки прав
+    DevConsole/Role.cs                 роли для этапа 2
 tests/GameProxies.Tests/
     ProxyTests.cs                   два примера; остальные пишете вы
 ```

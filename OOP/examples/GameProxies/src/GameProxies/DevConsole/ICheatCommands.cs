@@ -1,4 +1,4 @@
-namespace GameProxies.Console;
+namespace GameProxies.DevConsole;
 
 public interface ICheatCommands
 {
