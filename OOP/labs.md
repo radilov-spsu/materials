@@ -16,6 +16,11 @@
 - [Лабораторная 12 · Команда: запрос, который стал объектом](labs/12-komanda-zapros-kotoryy-stal-obektom.md)
 - [Лабораторная 13 · Интерпретатор: грамматика, ставшая классами](labs/13-interpretator-grammatika-stavshaya-klassami.md)
 - [Лабораторная 14 · Посредник: связи, собранные в одно место](labs/14-posrednik-svyazi-sobrannye-v-odno-mesto.md)
+- [Лабораторная 15 · Стратегия: алгоритм, который можно подменить](labs/15-strategiya-algoritm-kotoryy-mozhno-podmenit.md)
+- [Лабораторная 16 · Шаблонный метод: скелет алгоритма в базовом классе](labs/16-shablonnyy-metod-skelet-algoritma-v-bazovom-klasse.md)
+- [Лабораторная 17 · Хранитель: снимок состояния, не вскрывающий объект](labs/17-khranitel-snimok-sostoyaniya-ne-vskryvayushchiy-obekt.md)
+- [Лабораторная 18 · Наблюдатель: один изменился — многие узнали](labs/18-nablyudatel-odin-izmenilsya-mnogie-uznali.md)
+- [Лабораторная 19 · Состояние: объект, меняющий поведение изнутри](labs/19-sostoyanie-obekt-menyayushchiy-povedenie-iznutri.md)
 
 Работа сдаётся в личном репозитории: ветка `OOP/lab-XX`, Pull Request в `main`,
 шаблон PR заполнить целиком. Задание приходит issue'ом в ваш репозиторий —

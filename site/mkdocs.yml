@@ -142,6 +142,11 @@ nav:
           - "Лабораторная 12 · Команда": OOP/labs/12-komanda-zapros-kotoryy-stal-obektom.md
           - "Лабораторная 13 · Интерпретатор": OOP/labs/13-interpretator-grammatika-stavshaya-klassami.md
           - "Лабораторная 14 · Посредник": OOP/labs/14-posrednik-svyazi-sobrannye-v-odno-mesto.md
+          - "Лабораторная 15 · Стратегия": OOP/labs/15-strategiya-algoritm-kotoryy-mozhno-podmenit.md
+          - "Лабораторная 16 · Шаблонный метод": OOP/labs/16-shablonnyy-metod-skelet-algoritma-v-bazovom-klasse.md
+          - "Лабораторная 17 · Хранитель": OOP/labs/17-khranitel-snimok-sostoyaniya-ne-vskryvayushchiy-obekt.md
+          - "Лабораторная 18 · Наблюдатель": OOP/labs/18-nablyudatel-odin-izmenilsya-mnogie-uznali.md
+          - "Лабораторная 19 · Состояние": OOP/labs/19-sostoyanie-obekt-menyayushchiy-povedenie-iznutri.md
   - Технология программирования:
       - О курсе: TechProg/index.md
       - "Проект курса":
