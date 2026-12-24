@@ -21,6 +21,7 @@
 - [Лабораторная 17 · Хранитель: снимок состояния, не вскрывающий объект](labs/17-khranitel-snimok-sostoyaniya-ne-vskryvayushchiy-obekt.md)
 - [Лабораторная 18 · Наблюдатель: один изменился — многие узнали](labs/18-nablyudatel-odin-izmenilsya-mnogie-uznali.md)
 - [Лабораторная 19 · Состояние: объект, меняющий поведение изнутри](labs/19-sostoyanie-obekt-menyayushchiy-povedenie-iznutri.md)
+- [Лабораторная 20 · Итератор](labs/20-iterator.md)
 
 Работа сдаётся в личном репозитории: ветка `OOP/lab-XX`, Pull Request в `main`,
 шаблон PR заполнить целиком. Задание приходит issue'ом в ваш репозиторий —

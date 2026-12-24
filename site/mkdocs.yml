@@ -147,6 +147,7 @@ nav:
           - "Лабораторная 17 · Хранитель": OOP/labs/17-khranitel-snimok-sostoyaniya-ne-vskryvayushchiy-obekt.md
           - "Лабораторная 18 · Наблюдатель": OOP/labs/18-nablyudatel-odin-izmenilsya-mnogie-uznali.md
           - "Лабораторная 19 · Состояние": OOP/labs/19-sostoyanie-obekt-menyayushchiy-povedenie-iznutri.md
+          - "Лабораторная 20 · Итератор": OOP/labs/20-iterator.md
   - Технология программирования:
       - О курсе: TechProg/index.md
       - "Проект курса":
